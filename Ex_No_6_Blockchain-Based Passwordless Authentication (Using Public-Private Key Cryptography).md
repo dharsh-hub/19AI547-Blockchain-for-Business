@@ -1,8 +1,8 @@
-# Experiment 6: Blockchain-Based Passwordless Authentication (Using Public-Private Key Cryptography)
-# Aim:
+## Experiment 6: Blockchain-Based Passwordless Authentication (Using Public-Private Key Cryptography)
+### Aim:
 To implement a secure passwordless authentication system using public-private key cryptography on Ethereum. This prevents phishing and password leaks.
 
-# Algorithm:
+### Algorithm:
 Step 1: User Registration
 A user registers with their Ethereum public key (instead of a password).
 
@@ -15,7 +15,7 @@ The smart contract verifies the signature using the user’s public key.
 
 
 
-# Program:
+### Program:
 ```
 // SPDX-License-Identifier: MIT
 pragma solidity ^0.8.20;
@@ -93,7 +93,7 @@ contract PasswordlessAuthDemo {
 }
 ```
 
-# Expected Output:
+### Expected Output:
 Users can register without a password.
 
 
@@ -102,9 +102,14 @@ Users sign a challenge with their private key for authentication.
 
 The smart contract verifies signatures to confirm identity.
 
+<img width="1911" height="1081" alt="Screenshot 2026-12-03 085047" src="https://github.com/user-attachments/assets/5fe748ae-e908-48c9-bf30-34d7c7883bac" />
+
+<img width="1915" height="1087" alt="Screenshot 2026-12-03 084951" src="https://github.com/user-attachments/assets/82f75bd4-25b3-4adb-bcdf-3c2264c7f783" />
+
+<img width="1915" height="1093" alt="Screenshot 2026-12-03 085356" src="https://github.com/user-attachments/assets/6f042606-de1a-4349-bc9b-8d7d02018b2d" />
 
 
-# High-Level Overview:
+### High-Level Overview:
 Eliminates password hacks & phishing attacks.
 
 
@@ -113,4 +118,5 @@ Uses Ethereum's built-in cryptographic functions.
 
 Inspired by Web3 login solutions like MetaMask authentication.
 
-# RESULT: 
+### RESULT: 
+Hence we implemented code for Blockchain-Based Passwordless Authentication (Using Public-Private Key Cryptography)
